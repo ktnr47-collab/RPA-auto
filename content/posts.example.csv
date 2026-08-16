@@ -1,0 +1,5 @@
+id,platform,type,text,media_path,scheduled_at,status,error
+1,x,text,"今日の投稿です #テスト",,,pending,
+2,threads,text,"Threadsへのテキスト投稿です",,,pending,
+3,instagram,image,"インスタ投稿のキャプションです",content/media/sample1.jpg,,pending,
+4,tiktok,video,"TikTok動画のキャプション #fyp",content/media/sample1.mp4,2026-08-20T09:00:00,pending,

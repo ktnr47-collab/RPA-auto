@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# ログイン済みブラウザセッション(Cookie情報を含むため絶対にコミットしないこと)
+sessions/*.json
+
+# 実行ログ
+logs/*.log
+
+# 投稿用メディアファイル(サンプル以外)
+content/media/*
+!content/media/.gitkeep
+
+# 環境変数ファイル
+.env
+
+.DS_Store
